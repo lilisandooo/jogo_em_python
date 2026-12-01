@@ -24,6 +24,20 @@ dicionario = {
     "Algo que causa dano, prejudica ou destrói lentamente." : "Algo que causa dano, prejudica ou destrói lentamente.",
 }
 
+tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
+while tutorial != "S" and tutorial != "N":
+    print("Resposta inválida!")
+    tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
+if tutorial == "S":
+    print("O jogo funciona da seguinte maneira:")
+    print("Ao iniciar, o jogo vai te perguntar quantas vezes você pretende tentar, e quando você informar a quantidade de tentativas o jogo vai te perguntar em qual dificuldade você prefere jogar, e quando você informar a dificuldade o jogo vai ser iniciado.")
+    print("Quando o jogo iniciar ele vai te dar o significado de uma palavra aleatória e você terá que adivinhar a qual palavra esse significado se refere, se você acertar receberá um ponto e passará para a próxima pergunta repetindo assim o processo até acabar a quantidade de tentativas que você informou.")
+    print("Ao fim das tentativas o jogo irá informar o número de pontos acumulados e o número de tentativas. O número de pontos equivale a quantos acertos você tem.")
+    print("Depois disso você poderá dizer se deseja jogar novamente.")
+    print("Fim do tutorial, aproveite o jogo!")
+elif tutorial == "N":
+    print("Vamos iniciar o jogo!")
+
 tentativas = int(input("Digite quantas questões pretende fazer:  "))
 pontos = 0
 
