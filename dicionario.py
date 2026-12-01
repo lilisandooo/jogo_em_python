@@ -1,36 +1,44 @@
+#Treino de vocabulário !
 
 import random
 
 dicionario1 = {
-    "Que dura pouco tempo; passageiro ou transitório.": "Efêmero",
-    "oi": "oie"
+    "Lugar onde dormimos.":"Cama",
+    "Animal que mia.":"Gato",
+    "Objeto usado para escrever.":"Lápis",
+    "Fruta amarela e curvada.":"Banana",
+    "Lugar onde guardamos roupas.":"Armário",
+    "O contrário de quente.":"Frio",
+    "Objeto usado para abrir portas.":"Chave",
+    "Animal que late.":"Cachorro",
+    "Lugar onde estudamos.":"Escola",
+    "Objeto usado para ver as horas.":"Relógio"
 }
 
 dicionario2 = {
-    "Capacidade de se colocar no lugar de outra pessoa e sentir o que ela sente.": "Empatia",
-    "Algo que faz parte da essência ou natureza de algo; inseparável.": "Inerente",
-    "Que age com ordem, cuidado e atenção aos detalhes.": "Metódico",
-    "Que é próprio ou característico de alguém ou algo; singular.": "Peculiar",
-    "Firmeza e constância para alcançar um objetivo, mesmo diante de dificuldades.": "Perseverança",
-    "Que tem percepção rápida, aguda e inteligência para notar detalhes.": "Perspicaz",
-    "Que fala ou escreve usando palavras demais, de forma longa e pouco objetiva.": "Prolixo",
-    "Capacidade de se adaptar e recuperar-se bem diante de adversidades.": "Resiliência",
-    "Astuto, esperto, com facilidade para entender situações ou intenções.": "Sagaz",
-    "blah": "bu"
+    "Sensação de medo ou ansiedade diante de algo desconhecido.":"Apreensão",
+    "Pessoa que escreve livros.":"Escritor",
+    "Instrumento utilizado para medir a temperatura.":"Termômetro",
+    "Ato de ajudar alguém sem esperar recompensa.":"Solidariedade",
+    "Fenômeno em que a água passa do líquido para o gasoso.":"Evaporação",
+    "Lugar onde objetos históricos são preservados.":"Museu",
+    "Capacidade de compreender os sentimentos de outra pessoa.":"Empatia",
+    "Aumento da quantidade ou tamanho de algo.":"Crescimento",
+    "Algo que acontece de forma inesperada.":"Surpresa",
+    "Pessoa que estuda os astros e o universo.":"Astrônomo"
 }
 
 dicionario3 = {
-    "Descoberta feliz, valiosa ou interessante feita por acaso.": "Serendipidade",
-    "Que eleva o espírito; de beleza ou grandeza extraordinária.": "Sublime",
-    "Expressão de alegria por uma boa notícia recebida ou recompensa dada a quem traz novidades.": "Alvíssaras",
-    "Estado de profundo encantamento, admiração ou êxtase diante de algo belo.": "Enlevo",
-    "Aquilo que é tão grandioso, belo ou intenso que não pode ser descrito com palavras.": "Inefável",
-    "Que demonstra fraqueza, abatimento ou uma melancolia suave e sonhadora.": "Lânguido",
-    "O cheiro característico e agradável que sobe da terra seca quando começa a chover.": "Petricor",
-    "Conversa que uma pessoa tem consigo mesma em voz alta, como uma reflexão solitária.": "Solilóquio",
-    "Algo muito difícil de compreender, obscuro ou confuso.": "Abstruso",
-    "Característica filosófica daquilo que existe por si mesmo, sem depender de outra causa.": "Asseidade",
-    "Algo que causa dano, prejudica ou destrói lentamente.": "Nocivo"
+    "Que dura pouco tempo; passageiro ou transitório.":"Efêmero",
+    "Característica de algo que não pode ser explicado facilmente.":"Enigmático",
+    "Sentimento de profunda tristeza ou melancolia.":"Languidez",
+    "Capacidade de se adaptar a situações difíceis.":"Resiliência",
+    "Que demonstra grande conhecimento sobre determinado assunto.":"Erudito",
+    "Ato de falar de maneira exagerada ou grandiosa.":"Ostentação",
+    "Ausência de sentido ou lógica.":"Absurdo",
+    "Que acontece ao mesmo tempo que outra coisa.":"Simultâneo",
+    "Dificuldade de compreender ou interpretar algo.":"Obscuridade",
+    "Característica de algo que é difícil de alcançar ou conquistar.":"Inacessível"
 }
 
 print("TREINO DE VOCABULÁRIO")
@@ -69,7 +77,7 @@ while True:
 
     pontos = 0
 
-    dificuldade = input("\nSelecione a dificuldade do jogo:\n[1] Fácil\n[2] Médio\n[3] Difícil\nEscolha:).strip()
+    dificuldade = int(input(f"Selecione a dificuldade do jogo:\n[1] Fácil\n[2] Médio\n[3] Difícil\nEscolha:)).strip().lower()
 
     while dificuldade not in ["1", "2", "3"]:
         print("Dificuldade inválida!")
@@ -121,3 +129,4 @@ while True:
     if jogar_dnv != "sim":
         print("Obrigado por jogar!")
         print("Até a próxima!")
+        break
