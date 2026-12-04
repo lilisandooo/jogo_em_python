@@ -123,3 +123,10 @@ while True:
         print("Obrigado por jogar!")
         print("Até a próxima!")
         break
+        
+# Ideias que podemos considerar adicionar; 
+#Uma dica antes do jogador digitar a resposta
+#um tutorial antes de começar;explicando como o jogo funciona
+#uma opção no final de jogar novamente
+#deixar mais decorado os textos e tals.
+#Mais palavras
