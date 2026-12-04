@@ -95,10 +95,7 @@ while True:
 
         pergunta = random.choice(list(dicionario))
 
-        resposta = input(
-            f"\nQuestão {t + 1}/{tentativas}\n"
-            f'Qual palavra melhor define "{pergunta}"? '
-        )
+        resposta = input(f'Questão {t + 1}/{tentativas}\nQual palavra melhor define "{pergunta}"?')
 
         if resposta.strip().lower() == dicionario[pergunta].lower():
             print("Correto! Você ganhou um ponto!")
@@ -115,18 +112,16 @@ while True:
 
     jogar_dnv = input("Deseja jogar novamente? (Sim/Não): ").strip().lower()
 
-    while jogar_dnv not in ["sim", "não", "nao"]:
-        print("Resposta inválida!")
-        jogar_dnv = input("Deseja jogar novamente? (Sim/Não): ").strip().lower()
-
     if jogar_dnv != "sim":
         print("Obrigado por jogar!")
         print("Até a próxima!")
         break
         
+        
 # Ideias que podemos considerar adicionar; 
 #Uma dica antes do jogador digitar a resposta
-#um tutorial antes de começar;explicando como o jogo funciona
-#uma opção no final de jogar novamente
+#um tutorial antes de começar;explicando como o jogo funciona - ok
+#uma opção no final de jogar novamente - ok
 #deixar mais decorado os textos e tals.
-#Mais palavras
+# barulho de FAH quando a pessoa errar
+#Mais palavras - ok
