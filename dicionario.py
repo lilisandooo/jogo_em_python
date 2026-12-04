@@ -41,28 +41,21 @@ dicionario3 = {
     "Característica de algo que é difícil de alcançar ou conquistar.":"Inacessível"
 }
 
-print("TREINO DE VOCABULÁRIO")
+print("TREINO DE VOCABULÁRIO: O JOGO")
 
-tutorial = input("Você deseja fazer o tutorial? (S/N): ").strip().upper()
-
-while tutorial not in ["S", "N"]:
+tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
+while tutorial != "S" and tutorial != "N":
     print("Resposta inválida!")
-    tutorial = input("Você deseja fazer o tutorial? (S/N): ").strip().upper()
-
+    tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
 if tutorial == "S":
-    print("\nO jogo funciona da seguinte maneira:")
-    print("1. Você escolhe quantas questões pretende responder.")
-    print("2. Depois, escolhe o nível de dificuldade.")
-    print("3. O jogo apresenta o significado de uma palavra aleatória.")
-    print("4. Você deverá adivinhar qual palavra corresponde ao significado.")
-    print("5. Cada resposta correta vale um ponto.")
-    print("6. Ao final, o jogo apresenta sua pontuação.")
-    print("\nExistem três níveis de dificuldade:")
-    print("[1] Fácil")
-    print("[2] Médio")
-    print("[3] Difícil")
-    print("\nDepois de terminar, você poderá escolher se deseja jogar novamente.")
-    print("\nFim do tutorial! Aproveite o jogo!\n")
+    print("O jogo funciona da seguinte maneira:")
+    print("Ao iniciar, o jogo vai te perguntar quantas vezes você pretende tentar, e quando você informar a quantidade de tentativas o jogo vai te perguntar em qual dificuldade você prefere jogar, e quando você informar a dificuldade o jogo vai ser iniciado.")
+    print("Quando o jogo iniciar ele vai te dar o significado de uma palavra aleatória e você terá que adivinhar a qual palavra esse significado se refere, se você acertar receberá um ponto e passará para a próxima pergunta repetindo assim o processo até acabar a quantidade de tentativas que você informou.")
+    print("Ao fim das tentativas o jogo irá informar o número de pontos acumulados e o número de tentativas. O número de pontos equivale a quantos acertos você tem.")
+    print("Depois disso você poderá dizer se deseja jogar novamente.")
+    print("Fim do tutorial, aproveite o jogo!")
+elif tutorial == "N":
+    print("Vamos iniciar o jogo!")
 
 else:
     print("\nVamos iniciar o jogo!\n")
