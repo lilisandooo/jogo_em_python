@@ -1,7 +1,7 @@
 #Treino de vocabulário !
 
 import random
-
+#Ajustar dicas dps:   "Lugar onde dormimos.":["Cama", "Travesseiro(dica)"],
 dicionario1 = {
     "Lugar onde dormimos.":"Cama",
     "Animal que mia.":"Gato",
