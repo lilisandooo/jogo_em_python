@@ -44,17 +44,14 @@ dicionario3 = {
 print("TREINO DE VOCABULÁRIO: O JOGO")
 
 tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
-while tutorial != "S" and tutorial != "N":
-    print("Resposta inválida!")
-    tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
-if tutorial == "S":
+if tutorial == "s":
     print("O jogo funciona da seguinte maneira:")
     print("Ao iniciar, o jogo vai te perguntar quantas vezes você pretende tentar, e quando você informar a quantidade de tentativas o jogo vai te perguntar em qual dificuldade você prefere jogar, e quando você informar a dificuldade o jogo vai ser iniciado.")
     print("Quando o jogo iniciar ele vai te dar o significado de uma palavra aleatória e você terá que adivinhar a qual palavra esse significado se refere, se você acertar receberá um ponto e passará para a próxima pergunta repetindo assim o processo até acabar a quantidade de tentativas que você informou.")
     print("Ao fim das tentativas o jogo irá informar o número de pontos acumulados e o número de tentativas. O número de pontos equivale a quantos acertos você tem.")
     print("Depois disso você poderá dizer se deseja jogar novamente.")
     print("Fim do tutorial, aproveite o jogo!")
-elif tutorial == "N":
+elif tutorial == "n":
     print("Vamos iniciar o jogo!")
 
 else:
@@ -64,29 +61,28 @@ while True:
 
     tentativas = int(input("\nDigite quantas questões pretende fazer: "))
 
-    while tentativas <= 0:
+    if tentativas <= 0 < 10:
         print("Digite uma quantidade válida de questões!")
         tentativas = int(input("Digite quantas questões pretende fazer: "))
 
     pontos = 0
 
-    dificuldade = int(input(f"Selecione a dificuldade do jogo:\n[1] Fácil\n[2] Médio\n[3] Difícil\nEscolha:)).strip().lower()
+    dificuldade = int(input(f"Selecione a dificuldade do jogo:\n[1] Fácil\n[2] Médio\n[3] Difícil\nEscolha: "))
 
-    while dificuldade not in ["1", "2", "3"]:
-        print("Dificuldade inválida!")
-        dificuldade = input("Selecione a dificuldade:\n[1] Fácil\n[2] Médio\n[3] Difícil\nEscolha: ").strip()
-
-    if dificuldade == "1":
+    if dificuldade == 1:
         dicionario = dicionario1
         nome_dificuldade = "Fácil"
 
-    elif dificuldade == "2":
+    elif dificuldade == 2:
         dicionario = dicionario2
         nome_dificuldade = "Médio"
 
-    else:
+    elif dificuldade == 3:
         dicionario = dicionario3
         nome_dificuldade = "Difícil"
+
+    else:
+        print("Dificuldade inválida!")
 
     print(f"\nDificuldade selecionada: {nome_dificuldade}")
     print("\nBoa sorte!\n")
