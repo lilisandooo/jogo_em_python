@@ -3,42 +3,42 @@
 import random
 #Ajustar dicas dps:   "Lugar onde dormimos.":["Cama", "Travesseiro(dica)"],
 dicionario1 = {
-    "Lugar onde dormimos.":"Cama",
-    "Animal que mia.":"Gato",
-    "Objeto usado para escrever.":"Lápis",
-    "Fruta amarela e curvada.":"Banana",
-    "Lugar onde guardamos roupas.":"Armário",
-    "O contrário de quente.":"Frio",
-    "Objeto usado para abrir portas.":"Chave",
-    "Animal que late.":"Cachorro",
-    "Lugar onde estudamos.":"Escola",
-    "Objeto usado para ver as horas.":"Relógio"
+    "Lugar onde dormimos.":["Cama", "Travesseiro"],
+    "Animal que mia.":["Gato", "Felino"]
+    "Objeto usado para escrever.":["Lápis", "Apontador"]
+    "Fruta amarela e curvada.":["Banana", "Macaco"]
+    "Lugar onde guardamos roupas.":["Armário", "Cabide"],
+    "O contrário de quente.":["Frio", "Inverno"]
+    "Objeto usado para abrir portas.":["Chave", "Cadeado"]
+    "Animal que late.":["Cachorro", "Coleira"]
+    "Lugar onde estudamos.":["Escola", "Intervalo"]
+    "Objeto usado para ver as horas.":["Relógio", "Ponteiros"]
 }
 
 dicionario2 = {
-    "Sensação de medo ou ansiedade diante de algo desconhecido.":"Apreensão",
-    "Pessoa que escreve livros.":"Escritor",
-    "Instrumento utilizado para medir a temperatura.":"Termômetro",
-    "Ato de ajudar alguém sem esperar recompensa.":"Solidariedade",
-    "Fenômeno em que a água passa do líquido para o gasoso.":"Evaporação",
-    "Lugar onde objetos históricos são preservados.":"Museu",
-    "Capacidade de compreender os sentimentos de outra pessoa.":"Empatia",
-    "Aumento da quantidade ou tamanho de algo.":"Crescimento",
-    "Algo que acontece de forma inesperada.":"Surpresa",
-    "Pessoa que estuda os astros e o universo.":"Astrônomo"
+    "Sensação de medo ou ansiedade diante de algo desconhecido.":["Apreensão", "Nervosismo"]
+    "Pessoa que escreve livros.":["Escritor", "Literatura"]
+    "Instrumento utilizado para medir a temperatura.":["Termômetro", "Febre"]
+    "Ato de ajudar alguém sem esperar recompensa.":["Solidariedade", "Empatia"]
+    "Fenômeno em que a água passa do líquido para o gasoso.":["Evaporação", "Vapor"]
+    "Lugar onde objetos históricos são preservados.":["Museu", "Exposição"]
+    "Capacidade de compreender os sentimentos de outra pessoa.":["Empatia", "Compreensão"]
+    "Aumento da quantidade ou tamanho de algo.":["Crescimento", "Desenvolvimento"]
+    "Algo que acontece de forma inesperada.":["Surpresa", "Festa"]
+    "Pessoa que estuda os astros e o universo.":["Astrônomo", "Observação"]
 }
 
 dicionario3 = {
-    "Que dura pouco tempo; passageiro ou transitório.":"Efêmero",
-    "Característica de algo que não pode ser explicado facilmente.":"Enigmático",
-    "Sentimento de profunda tristeza ou melancolia.":"Languidez",
-    "Capacidade de se adaptar a situações difíceis.":"Resiliência",
-    "Que demonstra grande conhecimento sobre determinado assunto.":"Erudito",
-    "Ato de falar de maneira exagerada ou grandiosa.":"Ostentação",
-    "Ausência de sentido ou lógica.":"Absurdo",
-    "Que acontece ao mesmo tempo que outra coisa.":"Simultâneo",
-    "Dificuldade de compreender ou interpretar algo.":"Obscuridade",
-    "Característica de algo que é difícil de alcançar ou conquistar.":"Inacessível"
+    "Que dura pouco tempo; passageiro ou transitório.":["Efêmero", "Momentâneo"]
+    "Característica de algo que não pode ser explicado facilmente.":["Enigmático", "Ambíguo"]
+    "Sentimento de profunda tristeza ou melancolia.":["Languidez", "Desmotivação"]
+    "Capacidade de se adaptar a situações difíceis.":["Resiliência", "Determinação"]
+    "Que demonstra grande conhecimento sobre determinado assunto.":["Erudito", "Estudioso"]
+    "Ato de falar de maneira exagerada ou grandiosa.":["Ostentação", "Extravagância"]
+    "Ausência de sentido ou lógica.":["Absurdo", "Irracional"]
+    "Que acontece ao mesmo tempo que outra coisa.":["Simultâneo", "Coincidente"]
+    "Dificuldade de compreender ou interpretar algo.":["Obscuridade", "Escuridão"]
+    "Característica de algo que é difícil de alcançar ou conquistar.":["Inacessível", "Distante"]
 }
 
 print("TREINO DE VOCABULÁRIO: O JOGO")
