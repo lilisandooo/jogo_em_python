@@ -2,42 +2,45 @@
 
 import random
 #Ajustar dicas dps:   "Lugar onde dormimos.":["Cama", "Travesseiro(dica)"],
+
+#Treino de vocabulário !
+
 dicionario1 = {
     "Lugar onde dormimos.":["Cama", "Travesseiro"],
-    "Animal que mia.":["Gato", "Felino"]
-    "Objeto usado para escrever.":["Lápis", "Apontador"]
-    "Fruta amarela e curvada.":["Banana", "Macaco"]
+    "Animal que mia.":["Gato", "Felino"],
+    "Objeto usado para escrever.":["Lápis", "Apontador"],
+    "Fruta amarela e curvada.":["Banana", "Macaco"],
     "Lugar onde guardamos roupas.":["Armário", "Cabide"],
-    "O contrário de quente.":["Frio", "Inverno"]
-    "Objeto usado para abrir portas.":["Chave", "Cadeado"]
-    "Animal que late.":["Cachorro", "Coleira"]
-    "Lugar onde estudamos.":["Escola", "Intervalo"]
+    "O contrário de quente.":["Frio", "Inverno"],
+    "Objeto usado para abrir portas.":["Chave", "Cadeado"],
+    "Animal que late.":["Cachorro", "Coleira"],
+    "Lugar onde estudamos.":["Escola", "Intervalo"],
     "Objeto usado para ver as horas.":["Relógio", "Ponteiros"]
 }
 
 dicionario2 = {
-    "Sensação de medo ou ansiedade diante de algo desconhecido.":["Apreensão", "Nervosismo"]
-    "Pessoa que escreve livros.":["Escritor", "Literatura"]
-    "Instrumento utilizado para medir a temperatura.":["Termômetro", "Febre"]
-    "Ato de ajudar alguém sem esperar recompensa.":["Solidariedade", "Empatia"]
-    "Fenômeno em que a água passa do líquido para o gasoso.":["Evaporação", "Vapor"]
-    "Lugar onde objetos históricos são preservados.":["Museu", "Exposição"]
-    "Capacidade de compreender os sentimentos de outra pessoa.":["Empatia", "Compreensão"]
-    "Aumento da quantidade ou tamanho de algo.":["Crescimento", "Desenvolvimento"]
-    "Algo que acontece de forma inesperada.":["Surpresa", "Festa"]
+    "Sensação de medo ou ansiedade diante de algo desconhecido.":["Apreensão", "Nervosismo"],
+    "Pessoa que escreve livros.":["Escritor", "Literatura"],
+    "Instrumento utilizado para medir a temperatura.":["Termômetro", "Febre"],
+    "Ato de ajudar alguém sem esperar recompensa.":["Solidariedade", "Empatia"],
+    "Fenômeno em que a água passa do líquido para o gasoso.":["Evaporação", "Vapor"],
+    "Lugar onde objetos históricos são preservados.":["Museu", "Exposição"],
+    "Capacidade de compreender os sentimentos de outra pessoa.":["Empatia", "Compreensão"],
+    "Aumento da quantidade ou tamanho de algo.":["Crescimento", "Desenvolvimento"],
+    "Algo que acontece de forma inesperada.":["Surpresa", "Festa"],
     "Pessoa que estuda os astros e o universo.":["Astrônomo", "Observação"]
 }
 
 dicionario3 = {
-    "Que dura pouco tempo; passageiro ou transitório.":["Efêmero", "Momentâneo"]
-    "Característica de algo que não pode ser explicado facilmente.":["Enigmático", "Ambíguo"]
-    "Sentimento de profunda tristeza ou melancolia.":["Languidez", "Desmotivação"]
-    "Capacidade de se adaptar a situações difíceis.":["Resiliência", "Determinação"]
-    "Que demonstra grande conhecimento sobre determinado assunto.":["Erudito", "Estudioso"]
-    "Ato de falar de maneira exagerada ou grandiosa.":["Ostentação", "Extravagância"]
-    "Ausência de sentido ou lógica.":["Absurdo", "Irracional"]
-    "Que acontece ao mesmo tempo que outra coisa.":["Simultâneo", "Coincidente"]
-    "Dificuldade de compreender ou interpretar algo.":["Obscuridade", "Escuridão"]
+    "Que dura pouco tempo; passageiro ou transitório.":["Efêmero", "Momentâneo"],
+    "Característica de algo que não pode ser explicado facilmente.":["Enigmático", "Ambíguo"],
+    "Sentimento de profunda tristeza ou melancolia.":["Languidez", "Desmotivação"],
+    "Capacidade de se adaptar a situações difíceis.":["Resiliência", "Determinação"],
+    "Que demonstra grande conhecimento sobre determinado assunto.":["Erudito", "Estudioso"],
+    "Ato de falar de maneira exagerada ou grandiosa.":["Ostentação", "Extravagância"],
+    "Ausência de sentido ou lógica.":["Absurdo", "Irracional"],
+    "Que acontece ao mesmo tempo que outra coisa.":["Simultâneo", "Coincidente"],
+    "Dificuldade de compreender ou interpretar algo.":["Obscuridade", "Escuridão"],
     "Característica de algo que é difícil de alcançar ou conquistar.":["Inacessível", "Distante"]
 }
 
@@ -61,7 +64,7 @@ while True:
 
     tentativas = int(input("\nDigite quantas questões pretende fazer: "))
 
-    if tentativas <= 0 < 10:
+    if tentativas <= 0 or tentativas > 10:
         print("Digite uma quantidade válida de questões!")
         tentativas = int(input("Digite quantas questões pretende fazer: "))
 
@@ -91,14 +94,21 @@ while True:
 
         pergunta = random.choice(list(dicionario))
 
-        resposta = input(f'Questão {t + 1}/{tentativas}\nQual palavra melhor define "{pergunta}"?')
+        print(f'Questão {t + 1}/{tentativas}\nQual palavra melhor define "{pergunta}"?')
 
-        if resposta.strip().lower() == dicionario[pergunta].lower():
+        dica = input("Você deseja uma dica? (S/N): ").strip().lower()
+
+        if dica == "s":
+            print(f"Dica: {dicionario[pergunta][1]}")
+
+        resposta = input("Sua resposta: ")
+
+        if resposta.strip().lower() == dicionario[pergunta][0].lower():
             print("Correto! Você ganhou um ponto!")
             pontos += 1
 
         else:
-            print(f"Errado! A resposta certa é {dicionario[pergunta]}.")
+            print(f"Errado! A resposta certa é {dicionario[pergunta][0]}.")
 
     print(f"\nDificuldade: {nome_dificuldade}")
     print(f"Questões respondidas: {tentativas}")
@@ -112,12 +122,12 @@ while True:
         print("Obrigado por jogar!")
         print("Até a próxima!")
         break
-        
+
         
 # Ideias que podemos considerar adicionar; 
-#Uma dica antes do jogador digitar a resposta
+#Uma dica antes do jogador digitar a resposta - ok
 #um tutorial antes de começar;explicando como o jogo funciona - ok
 #uma opção no final de jogar novamente - ok
-#deixar mais decorado os textos e tals.
-# barulho de FAH quando a pessoa errar
+#deixar mais decorado os textos e tals. - ok
+# barulho de FAH quando a pessoa errar - ehhh
 #Mais palavras - ok
