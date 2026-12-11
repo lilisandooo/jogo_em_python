@@ -1,7 +1,9 @@
 #Treino de vocabulário !
 
+import time
 import random
 import pygame
+
 
 pygame.mixer.init()
 #Ajustar dicas dps:   "Lugar onde dormimos.":["Cama", "Travesseiro(dica)"],
@@ -52,16 +54,24 @@ print("TREINO DE VOCABULÁRIO: O JOGO")
 tutorial = input("Você deseja fazer o tutorial? (S/N)").strip().lower()
 if tutorial == "s":
     print("O jogo funciona da seguinte maneira:")
+    time.sleep(4)
     print("Ao iniciar, o jogo vai te perguntar quantas vezes você pretende tentar, e quando você informar a quantidade de tentativas o jogo vai te perguntar em qual dificuldade você prefere jogar, e quando você informar a dificuldade o jogo vai ser iniciado.")
+    time.sleep(4)
     print("Quando o jogo iniciar ele vai te dar o significado de uma palavra aleatória e você terá que adivinhar a qual palavra esse significado se refere, se você acertar receberá um ponto e passará para a próxima pergunta repetindo assim o processo até acabar a quantidade de tentativas que você informou.")
+    time.sleep(4)
     print("Ao fim das tentativas o jogo irá informar o número de pontos acumulados e o número de tentativas. O número de pontos equivale a quantos acertos você tem.")
+    time.sleep(4)
     print("Depois disso você poderá dizer se deseja jogar novamente.")
+    time.sleep(4)
     print("Fim do tutorial, aproveite o jogo!")
+    time.sleep(4)
 elif tutorial == "n":
     print("Vamos iniciar o jogo!")
+    time.sleep(4)
 
 else:
     print("\nVamos iniciar o jogo!\n")
+    time.sleep(4)
 
 while True:
 
@@ -69,11 +79,14 @@ while True:
 
     if tentativas <= 0 or tentativas > 10:
         print("Digite uma quantidade válida de questões!")
+        time.sleep(4)
         tentativas = int(input("Digite quantas questões pretende fazer: "))
+        time.sleep(4)
 
     pontos = 0
 
     dificuldade = int(input(f"Selecione a dificuldade do jogo:\n[1] Fácil\n[2] Médio\n[3] Difícil\nEscolha: "))
+    time.sleep(4)
 
     if dificuldade == 1:
         dicionario = dicionario1
@@ -105,7 +118,9 @@ while True:
 
         while dica != "s" and dica != "n":
             print("Resposta inválida! Digite S para sim ou N para não.")
+            time.sleep(4)
             dica = input("Você deseja uma dica? (S/N): ").strip().lower()
+            time.sleep(4)
 
         if dica == "s":
             print(f"Dica: {dicionario[pergunta][1]}")
@@ -122,15 +137,20 @@ while True:
             pygame.mixer.music.play()
 
     print(f"\nDificuldade: {nome_dificuldade}")
+    time.sleep(4)
     print(f"Questões respondidas: {tentativas}")
+    time.sleep(4)
     print(f"Respostas corretas: {pontos}")
+    time.sleep(4)
     print(f"Respostas incorretas: {tentativas - pontos}")
+    time.sleep(4)
     print(f"\nSua pontuação foi: {pontos}/{tentativas}")
 
     jogar_dnv = input("Deseja jogar novamente? (Sim/Não): ").strip().lower()
 
     if jogar_dnv != "sim":
         print("Obrigado por jogar!")
+        time.sleep(4)
         print("Até a próxima!")
         break
 
