@@ -1,6 +1,9 @@
 #Treino de vocabulário !
 
 import random
+import pygame
+
+pygame.mixer.init()
 #Ajustar dicas dps:   "Lugar onde dormimos.":["Cama", "Travesseiro(dica)"],
 
 #Treino de vocabulário !
@@ -90,13 +93,19 @@ while True:
     print(f"\nDificuldade selecionada: {nome_dificuldade}")
     print("\nBoa sorte!\n")
 
-    for t in range(tentativas):
+    perguntas = list(dicionario.keys())
+    random.shuffle(perguntas)
 
-        pergunta = random.choice(list(dicionario))
+    for t in range(tentativas):
+        pergunta = perguntas[t]
 
         print(f'Questão {t + 1}/{tentativas}\nQual palavra melhor define "{pergunta}"?')
 
         dica = input("Você deseja uma dica? (S/N): ").strip().lower()
+
+        while dica != "s" and dica != "n":
+            print("Resposta inválida! Digite S para sim ou N para não.")
+            dica = input("Você deseja uma dica? (S/N): ").strip().lower()
 
         if dica == "s":
             print(f"Dica: {dicionario[pergunta][1]}")
@@ -109,6 +118,8 @@ while True:
 
         else:
             print(f"Errado! A resposta certa é {dicionario[pergunta][0]}.")
+            pygame.mixer.music.load("fahhh.mp3")
+            pygame.mixer.music.play()
 
     print(f"\nDificuldade: {nome_dificuldade}")
     print(f"Questões respondidas: {tentativas}")
